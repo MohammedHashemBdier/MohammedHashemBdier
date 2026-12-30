@@ -3,7 +3,7 @@
 
   <br /><br />
 
-  <h3>Software &amp; AI Engineer &nbsp;|&nbsp; Mobile (Flutter) &nbsp;•&nbsp; Computer Vision &nbsp;•&nbsp; Applied AI, NLP &amp; Robotics</h3>
+  <h3>Software &amp; AI Engineer &nbsp;|&nbsp; Mobile (Flutter) &nbsp;•&nbsp; Computer Vision &nbsp;•&nbsp; Applied AI &amp; Robotics</h3>
   <p><em>"A designer who sees through code... A developer who paints with logic!"</em></p>
 
   <p>
@@ -30,7 +30,7 @@ I bridge **scalable software architecture**, **applied Artificial Intelligence**
 
 - **Education:** WASC (WSCUC) Regionally Accredited **B.S. in Computer Science** from *University of the People* (GPA `3.47/4.00`, Full Scholarship; Undergraduate Certificates in *Data Science* & *Network & Application Security*) & Senior in **Informatics Engineering (AI & NLP Specialization)** at *Damascus University*.
 - **Production Impact:** Built and scaled commercial cross-platform **Flutter** apps (*Hyper Cash* & *Hyper Net*) serving **15,000+ active users** with **99.5%+ crash-free sessions**, plus enterprise multi-platform operations suites.
-- **Applied AI, NLP, Vision & Robotics:** Engineered multi-family **Arabic Clinical NLP** ensembles (`0.8853` Macro F1 across 72.6k Q&As), real-time classical CV AR pipelines (`31–41 FPS`), Deep Learning CNN microservices (`96.2%` accuracy, `<200ms` FastAPI), Pure NumPy neural networks from scratch (`97.4%` MNIST), and cooperative **ROS 2 Jazzy** dual-robot systems.
+- **Applied AI, Vision & Robotics:** Engineered real-time classical CV AR pipelines (`31–41 FPS`), Deep Learning CNN microservices (`96.2%` accuracy, `<200ms` FastAPI), Pure NumPy neural networks from scratch (`97.4%` MNIST), and cooperative **ROS 2 Jazzy** dual-robot systems.
 
 ---
 
@@ -38,8 +38,8 @@ I bridge **scalable software architecture**, **applied Artificial Intelligence**
 
 | Project | Domain | Tech Stack | Key Highlights & Metrics |
 | :--- | :--- | :--- | :--- |
-| [**Al-Fateh Management System**](https://github.com/MohammedHashemBdier/Al_Fateh_Management) | Enterprise Flutter | `Flutter` `Clean MVVM` `BLoC` `GoRouter` | 4-platform ISP suite (Win/Web/iOS/Android), GPS Geofencing (`flutter_map`), 7-role RBAC, encrypted offline cache, **71/71 passing tests** |
 | [**Arabic Medical Question Classification**](https://github.com/MohammedHashemBdier/arabic-medical-question-classification) | Applied Arabic NLP | `PyTorch` `Transformers` `DAPT-MLM` `Scikit-Learn` | 22-model 3-family clinical ensemble on **72.6k Arabic Q&As**: Arabic BERTs (`WLP4+Attn+LLRD`), Hybrid Sparse NN + 18 domain cues, **0.88527 LB Macro F1** & **89.68% Val Acc** |
+| [**Al-Fateh Management System**](https://github.com/MohammedHashemBdier/Al_Fateh_Management) | Enterprise Flutter | `Flutter` `Clean MVVM` `BLoC` `GoRouter` | 4-platform ISP suite (Win/Web/iOS/Android), GPS Geofencing (`flutter_map`), 7-role RBAC, encrypted offline cache, **71/71 passing tests** |
 | [**PressForge Studio**](https://github.com/MohammedHashemBdier/BookletMaker) | Desktop & CLI Prepress | `Python` `PySide6` `PyMuPDF` `CI/CD` | Saddle-Stitch/Creep imposition, 12 Arabic RTL/LTR cover templates, **1M+ VDP QR vouchers**, **25 pytest tests**, dual Windows EXEs |
 | [**Real-Time AR Word Search Solver**](https://github.com/MohammedHashemBdier/real-time-ar-word-search-solver) | Classical Computer Vision | `Python` `OpenCV` `NumPy` | Zero-ML/zero-OCR AR engine at **31–41 FPS (720p)**, LK+RANSAC+ECC tracking, hand-occlusion masking, EN + 28 Arabic letters, **44/44 unit tests** |
 | [**Cooperative KUKA youBot Sorting**](https://github.com/MohammedHashemBdier/robotics-youbot-ros2-project) | Autonomous Robotics | `Python` `ROS 2 Jazzy` `Webots` | Dual mobile manipulators, onboard RGB vision, 5-DOF analytical IK (`±1.5mm` pose), dual-cube batching & ACK topic handoffs |
@@ -61,13 +61,10 @@ I bridge **scalable software architecture**, **applied Artificial Intelligence**
   <img src="https://img.shields.io/badge/Hive_%26_SQLite-00263E?style=for-the-badge&logo=sqlite&logoColor=D28B5C" />
 </p>
 
-**AI, NLP, Computer Vision & Robotics**
+**AI, Computer Vision & Robotics**
 <p>
   <img src="https://img.shields.io/badge/Python-00263E?style=for-the-badge&logo=python&logoColor=D28B5C" />
-  <img src="https://img.shields.io/badge/PyTorch-00263E?style=for-the-badge&logo=pytorch&logoColor=D28B5C" />
-  <img src="https://img.shields.io/badge/HuggingFace-00263E?style=for-the-badge&logo=huggingface&logoColor=D28B5C" />
   <img src="https://img.shields.io/badge/TensorFlow_%2F_Keras-00263E?style=for-the-badge&logo=tensorflow&logoColor=D28B5C" />
-  <img src="https://img.shields.io/badge/scikit--learn-00263E?style=for-the-badge&logo=scikitlearn&logoColor=D28B5C" />
   <img src="https://img.shields.io/badge/OpenCV-00263E?style=for-the-badge&logo=opencv&logoColor=D28B5C" />
   <img src="https://img.shields.io/badge/NumPy-00263E?style=for-the-badge&logo=numpy&logoColor=D28B5C" />
   <img src="https://img.shields.io/badge/ROS_2_Jazzy-00263E?style=for-the-badge&logo=ros&logoColor=D28B5C" />
