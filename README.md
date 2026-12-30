@@ -7,6 +7,9 @@
   <p><em>"A designer who sees through code... A developer who paints with logic!"</em></p>
 
   <p>
+    <a href="https://mohammedhashembdier.github.io/">
+      <img src="https://img.shields.io/badge/Portfolio-D28B5C?style=for-the-badge&logo=googlechrome&logoColor=001524" alt="Portfolio Website" />
+    </a>
     <a href="https://www.linkedin.com/in/mohammed-hashem-bdier/">
       <img src="https://img.shields.io/badge/LinkedIn-00263E?style=for-the-badge&logo=linkedin&logoColor=D28B5C" alt="LinkedIn" />
     </a>
