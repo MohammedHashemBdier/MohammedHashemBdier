@@ -81,6 +81,5 @@ I bridge **scalable software architecture**, **applied Artificial Intelligence**
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohammedHashemBdier&show_icons=true&bg_color=00263E&title_color=D28B5C&icon_color=D28B5C&text_color=FFFFFF&border_color=D28B5C&hide_border=false" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedHashemBdier&layout=compact&bg_color=00263E&title_color=D28B5C&text_color=FFFFFF&border_color=D28B5C&hide_border=false" height="170" alt="Top Languages" />
+  <sub>Engineered with precision by <strong>Mohammed Hashem Bdier</strong> • Damascus, Syria • Open to Remote Software &amp; AI Engineering Opportunities</sub>
 </div>
