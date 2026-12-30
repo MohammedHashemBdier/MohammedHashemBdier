@@ -85,5 +85,5 @@ I bridge **scalable software architecture**, **applied Artificial Intelligence**
 ---
 
 <div align="center">
-  <sub>Engineered with precision by <strong>Mohammed Hashem Bdier</strong> • Damascus, Syria • Open to Remote Software &amp; AI Engineering Opportunities</sub>
+  <sub>Official Website: <a href="https://mohammedhashembdier.github.io/"><strong>Mohammed Hashem Bdier</strong></a> &nbsp;•&nbsp; <a href="https://mohammedhashembdier.github.io/ar/"><strong>الموقع الرسمي — محمد هاشم بدير</strong></a><br />Engineered with precision by <strong>Mohammed Hashem Bdier (محمد هاشم بدير)</strong> • Damascus, Syria • Open to Remote Software &amp; AI Engineering Opportunities</sub>
 </div>
